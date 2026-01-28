@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Duplicate Asset Isolation
+  m_EditorClassIdentifier: 
+  m_GroupName: Duplicate Asset Isolation
+  m_Data:
+    m_SerializedData: []
+  m_GUID: c2b74ad5769853741934a032031c8c5e
+  m_SerializeEntries:
+  - m_GUID: 20ffe76c2439c403aabdd25bd94bf011
+    m_Address: Assets/Coffee/UIExtensions/UIEffect/Shaders/UI-Effect-Shiny.shader
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9dc7e810a87b444ab96919f3215c2fe5
+    m_Address: Assets/Coffee/UIExtensions/UIEffect/Materials/UI-Effect-Shiny.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 17abd020b54f3394283457272b258305, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: caeb813a34bc6eb49b501528f69b6841, type: 2}
+    - {fileID: 11400000, guid: 221ecddc4d68dce4cb61adb7caf9d82d, type: 2}

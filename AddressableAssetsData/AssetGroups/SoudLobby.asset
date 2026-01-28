@@ -1,0 +1,240 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: SoudLobby
+  m_EditorClassIdentifier: 
+  m_GroupName: SoudLobby
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 6cee37755e795304ba563fd3fc1ea2a7
+  m_SerializeEntries:
+  - m_GUID: 03b84af1d3555c346b62ea5a6f38641e
+    m_Address: DanOpen
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 044a6ff9b59d332469f662cd280eb47d
+    m_Address: SzPick
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0bd906f215d9c094587882350b924a6b
+    m_Address: MissGet - Copy
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 207fdf354b4429e4f81528d474ea351a
+    m_Address: Ices
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 25d4c4dce9c3bd841af47bc9aec23039
+    m_Address: Card_clear
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 39171aa1b96d7704e99d86b35a77eda4
+    m_Address: close
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3d39dc649c25c6b48ab9be64b1441459
+    m_Address: jewel_combosound_1
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3ec738303d98f5b4fbb7860abf955765
+    m_Address: BonusCandyCreate
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 411a7a1d211f9874a9d8e0fb6a40849d
+    m_Address: 01_Button
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 423ead7258bbf294193ba62ce71ee0ec
+    m_Address: StartHit
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 44ffb158712248e499250ad129162932
+    m_Address: MissGet
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 461e27d8dc8d57642a86c5b571b3e40e
+    m_Address: button_open
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 568e7273509139f42bd24fa7a738cf6a
+    m_Address: daoju
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 61ef035d33a4cf2458b04ed0dc4a05aa
+    m_Address: button_Click1
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6441337c6cecefa4f9553b1c9d267fba
+    m_Address: stage_matching
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6dc2518d85899c8438a4e8c84f014e81
+    m_Address: coinStart
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6fae3fd1c12c58146b030405485a31c1
+    m_Address: YouWin_cn
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 740cf599a9f74f744bed0e0bb9b5d635
+    m_Address: Btn_Click1
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 79c05a8c0edbe8542bc0c13e5836cd0e
+    m_Address: Accomplish
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7ce0334daf3a3da4190553df621ec679
+    m_Address: MissinChanged
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7e92eb71981dc634bbca2b36e39af6b1
+    m_Address: lighting
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8584ed7c3aca2944bb86c514d8d7842b
+    m_Address: JellySwap
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 928fc17109717ae419b86c385de430f3
+    m_Address: fengshan
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 939e92360beb36640bde9cd23e6e18b5
+    m_Address: user_Win
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 95825023a778fe74ca4c158fa0c70f2f
+    m_Address: 0
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 95e0b75cffce2344cae891254cb9c4ed
+    m_Address: xitieshi
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9fbf9d8172c8a7d479ebf60b6750afe8
+    m_Address: xxAdd
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a185ce7a1760b434f9486ace8d032d3e
+    m_Address: ClearMove
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a97532704a9c87c43814674d17829a54
+    m_Address: healer_hit_02
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b0e5532a62f357a4da519652e1ada1b2
+    m_Address: wangguan
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b1f20ba956fb0004fbddb7b15adbbaab
+    m_Address: StartFly
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b3eed62721513444c87e1411b04abbd6
+    m_Address: lost
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bd280026b59f3794e9929c1f2646b830
+    m_Address: open
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bf3a672d5aa65df45b0808173623390d
+    m_Address: 0_Box2
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c09adb49fdfc501429a7f1499ef4240a
+    m_Address: Spin3
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d49e013ef1242d94f8511e469d9b6443
+    m_Address: TimeAdd
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d503e9b2f679c9c4787d18dea8c547ae
+    m_Address: button_close
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d9b1ddd86661c9744bbc273221f2525a
+    m_Address: 0_Box1
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e19c31aaa6a839a4997ba7eb1cc49c57
+    m_Address: LollipopUse
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f9ba9850cf8812042ac7a3c53b3c9549
+    m_Address: CardAdd
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fb5036586c2c32d4899c037bf3527f4c
+    m_Address: MissinShider
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fdfeb0cdca9ed2641a1ed93b0a783780
+    m_Address: SdPick
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ff45c39ae13ef2045a38e726f0f32522
+    m_Address: CatJiao
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 17abd020b54f3394283457272b258305, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: acdb337e0b1a0eb45a323d93f4ecf09f, type: 2}
+    - {fileID: 11400000, guid: 02c51ef1c33dbdb498b81e8df9f02556, type: 2}

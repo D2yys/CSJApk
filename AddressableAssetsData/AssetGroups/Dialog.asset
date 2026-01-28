@@ -1,0 +1,295 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Dialog
+  m_EditorClassIdentifier: 
+  m_GroupName: Dialog
+  m_Data:
+    m_SerializedData: []
+  m_GUID: e4c74a65cdad81e44941d0f1c948e250
+  m_SerializeEntries:
+  - m_GUID: 02c66d47ad08c574287b6591d594eb81
+    m_Address: ZDEWin
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 05baa6393000af847b7877ce6978b474
+    m_Address: ProfileDialog_old
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0b404ed5cde11064f9123c2a783bc5a4
+    m_Address: PlayLevelDialog_tip
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1e04fdf31eed8bd4883eb07ac1e19df9
+    m_Address: Tmission_ScrollDialog
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 27b9f8cfe52e1834d8753f205aaffd20
+    m_Address: ZDELost
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2b058dd7478f40840b849f876463cff8
+    m_Address: Tyro_14ClockDialog
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 326285b8806a66347ba3ba17b9c374e7
+    m_Address: WinDialog_nextlevel
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3d31492c61f911a43b781cc17927b1cb
+    m_Address: Tyro_23Picklight
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3e46848b72a75c841a7973ce49a803a3
+    m_Address: PlayGetDialog
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 43f4d7f8997ed8b43a473aafa1441b49
+    m_Address: BoxOpenDialog
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 481925ee102058443bb10d3c29e498aa
+    m_Address: ZDETimeUPDialog
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 490176e2ba10f7d4cb09ac68424a19e7
+    m_Address: Tyro_24PickClock
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 52cc39fd50c6d9c4daa976cd76883f9f
+    m_Address: Shop
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 55a83eadfa8330e4aab5d946fea400d9
+    m_Address: BoxZDEWinDialog
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5a6548e60faef8b46b44332b00a46b7e
+    m_Address: Get_Tip
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5b168ba0ab22c444ba13ddb8a15c32d5
+    m_Address: ZDEJinDu
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5f15aa97dbe163a4d91de0fdf3fa0944
+    m_Address: CanvasLoad
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 627ad30405a1f874985c40cc6b6e8002
+    m_Address: WinDialog
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 68889be2756b4ab42b81850a71e67f34
+    m_Address: TianZM_Dialog
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6b04d456cf408364db01a90106c6871e
+    m_Address: CatVideo
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7b3b57d052d2b9a4184d3b1e5486def7
+    m_Address: ChangeName
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7e5b88a7a5cf1d242b3326b8868652bb
+    m_Address: TimeUPDialog
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 84639f8bf3067ce4bad2f0026973b2b7
+    m_Address: DailyGiftDialog
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8dda0150662fa05448636c7eba1d5b03
+    m_Address: BoxCoinDialog
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 902c412aafb6517498d6a0fc48fa2878
+    m_Address: ZDEStop
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 920fb8afe3366bd4ebdc4febd2237c3e
+    m_Address: GameStopDialog
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 97b35f3bc36e8044b91034b3e6fda608
+    m_Address: TmissionClose
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 984ba201c4cf41b46b28e03ac21c1d99
+    m_Address: LostDialog
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9e02151e9ff211d448709700b1af022e
+    m_Address: Tyro_10freezeTimeDialog
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a2c70c82913c9ca4c9743f855d98da96
+    m_Address: FrindTopDialog
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a40f74215b9b7de4f87ae2a645ed2f1d
+    m_Address: ChangeName_Edit
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a5aecdf7d8b5afe48b7ee82492c9e208
+    m_Address: Tyro_7magnetDialog
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a9ded8c6232d9944bb4f4bec347a5924
+    m_Address: Tyro_12LightDialog
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: aa4e6467822949d4b9da7006d6a412e6
+    m_Address: ZDEFuHuo
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b1aae45f3b949a848a26cb6eabc7a888
+    m_Address: HongBaoDialog
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b416b44136e5a9749841a2352ab669ba
+    m_Address: TimeBoxDialog
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b5d7a0258e4eb984693663ae6706e205
+    m_Address: InGameTip
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b88d2df5b571c3e448baa6b5b613078a
+    m_Address: TiLiAddDialog
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bb64ef28830bc4950ba4b1ab832e9cba
+    m_Address: GetPropDialog
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bdff6123023f63740b85092377cb796d
+    m_Address: XingXingDialog
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c35b48fcbaf6c4eff83d6dfb69fd3f49
+    m_Address: LevelTryAgainDialog
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c7e65f9218cf62f4c8b85d8843d99dd0
+    m_Address: FrindTop
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cfbbff4443913fe4ba08d82a6e03a05f
+    m_Address: Tyro_11GetMovel
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d09f7625024c5374180aabd590a55baa
+    m_Address: GameOutDialog
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d66da0be7bd60c142b48949944b5feee
+    m_Address: ZDEPlayDialog
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: deadbc9ccaf8c5b47adb92ce8240bc98
+    m_Address: ProfileDialog
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: df525577d7aa84c9aa2401c83331e7d5
+    m_Address: SettingDialog
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e7f071ab927a4344aa569b60314579c7
+    m_Address: PlayLevelDialog
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: efafdb5a42f502e4eb2042e8504b9b14
+    m_Address: Cat_GetTip
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f18f9fbbb44e7cc47ab37a4ce2ce629b
+    m_Address: Tyro_9shuffleDialog
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f342f92f32d44c3428c6e7ff58910414
+    m_Address: TopDialog_tip
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f8132905476c6624b86eee121993d6b8
+    m_Address: ZDEPropGet
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: faa33582778c2a242bbb9e5fe0550a9a
+    m_Address: Tyro_4Dialog
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fc701ae268c3aa34685811ded3bf0a55
+    m_Address: Tyro_8undoDialog
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 17abd020b54f3394283457272b258305, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: c25ecc51be6c45240a502a448f0ed850, type: 2}
+    - {fileID: 11400000, guid: e896196d27e951d4899b70e18747f8c2, type: 2}
