@@ -10,6 +10,7 @@ using Unity.Passport.Runtime.UI;
 using Unity.Passport.Sample.Scripts.Utils;
 using UnityEngine.Events;
 using Random = UnityEngine.Random;
+using HutongGames.PlayMaker.Actions;
 
 namespace Unity.Passport.Sample.Scripts.Leaderboard
 {
@@ -23,6 +24,7 @@ namespace Unity.Passport.Sample.Scripts.Leaderboard
         public Transform tabs;
         public Transform panels;
         public UnityEvent onConfigGenned = new();
+        
 
         public TextMeshProUGUI hintText;
         // 排行榜配置列表
@@ -107,7 +109,7 @@ namespace Unity.Passport.Sample.Scripts.Leaderboard
                 {
                     await PassportFeatureSDK.Leaderboard.UpdateScore(leaderboard.leaderboardSlugName, score);
                 }
-                UIMessage.Show($"经验值+{score}");
+                //UIMessage.Show($"经验值+{score}");
             }
             catch (PassportException e)
             {
@@ -168,8 +170,22 @@ namespace Unity.Passport.Sample.Scripts.Leaderboard
             for (int i = 0; i < ranks.Count; i += 1)
             {
                 var rank = ranks[i];
-                var obj = Instantiate(rankItemPrefab, parent);
-                obj.GetComponent<RankItem>().Init(rank);
+
+                if (i < 3)
+                {
+                    Debug.Log(i);
+                   int nb = i+1;
+                    Debug.Log(nb);
+                    string s = "Top" + nb;
+                    GameObject b = GameObject.Find(s);
+                    b.GetComponent<RankItem>().Init(rank);
+                }
+                else
+                {
+                    var obj = Instantiate(rankItemPrefab, parent);
+                    obj.GetComponent<RankItem>().Init(rank);
+                }
+               
             }
         }
         

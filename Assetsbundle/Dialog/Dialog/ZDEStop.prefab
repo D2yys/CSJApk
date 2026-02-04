@@ -932,7 +932,7 @@ MonoBehaviour:
         - 
         - 
         actionEnabled: 01010101
-        actionIsOpen: 01000000
+        actionIsOpen: 00000101
         actionStartIndex: 0000000004000000070000000b000000
         actionHashCodes: ba7ea101c030f103ba7ea1019ff80c02
         unityObjectParams: []
@@ -1032,7 +1032,7 @@ MonoBehaviour:
           tooltip: 
           showInInspector: 0
           networkSync: 0
-          value: ZDELost
+          value: ZDEJinDu
         - useVariable: 0
           name: 
           tooltip: 
@@ -1318,7 +1318,7 @@ MonoBehaviour:
     locked: 0
     manualUpdate: 0
     keepDelayedEventsOnStateExit: 0
-    preprocessed: 1
+    preprocessed: 0
     ExposedEvents: []
     RestartOnEnable: 1
     EnableDebugFlow: 0
@@ -2064,6 +2064,10 @@ PrefabInstance:
       value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 1177944931968203798, guid: 75230191ab834274983c1d5612da735a, type: 3}
+      propertyPath: fsm.preprocessed
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1177944931968203798, guid: 75230191ab834274983c1d5612da735a, type: 3}
       propertyPath: fsm.events.Array.size
       value: 2
       objectReference: {fileID: 0}
@@ -2386,6 +2390,10 @@ PrefabInstance:
     - target: {fileID: 4031892839495518027, guid: 75230191ab834274983c1d5612da735a, type: 3}
       propertyPath: m_Layer
       value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4336373860694342678, guid: 75230191ab834274983c1d5612da735a, type: 3}
+      propertyPath: fsm.preprocessed
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4336373860694342678, guid: 75230191ab834274983c1d5612da735a, type: 3}
       propertyPath: fsm.events.Array.size

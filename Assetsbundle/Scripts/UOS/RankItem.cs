@@ -45,7 +45,7 @@ namespace Unity.Passport.Sample.Scripts.Leaderboard
             {
                 text += $"（{config.Tier}）";
             }
-            tierText.text = text;
+            tierText.text = "第"+text+"关";
             
             // 设置排名
             if (config.Rank <= 0)
@@ -59,14 +59,14 @@ namespace Unity.Passport.Sample.Scripts.Leaderboard
             {
                 // 自定义排名
                 var obj = rankStatusList[(int)RankStatus.SelfDefined];
-                var textComp = obj.GetComponent<TextMeshProUGUI>();
+                var textComp = obj.GetComponent<Text>();
                 textComp.text = config.Rank.ToString();
                 obj.SetActive(true);
             }
             else
             {
                 // 金银铜牌
-                rankStatusList[(int)config.Rank].SetActive(true);
+               // rankStatusList[(int)config.Rank].SetActive(true);
             }
         }
 

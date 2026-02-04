@@ -132,7 +132,15 @@ public sealed class Example : MonoBehaviour
     // Load the reward Ad.
     public void LoadRewardAd()
     {
-        ExampleRewardAd.LoadReward(this, false);
+        if (Application.platform == RuntimePlatform.Android)
+        {
+      
+            ExampleRewardAd.LoadReward(this, false);
+        }
+        else
+        {
+            PlayMakerFSM.BroadcastEvent("AdGet");
+        }
     }
 
     // Show the reward Ad.

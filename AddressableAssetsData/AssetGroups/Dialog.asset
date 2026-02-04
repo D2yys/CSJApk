@@ -217,6 +217,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c1eb6aa5de9c9b04bbc02dcbd4fcfdb2
+    m_Address: SpinWell
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: c35b48fcbaf6c4eff83d6dfb69fd3f49
     m_Address: LevelTryAgainDialog
     m_ReadOnly: 0
