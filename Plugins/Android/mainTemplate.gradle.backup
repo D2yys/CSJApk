@@ -18,9 +18,7 @@ dependencies {
 
 // Android Resolver Exclusions Start
 android {
-  packagingOptions {  
-
-	      
+  packagingOptions {
       exclude ('/lib/arm64-v8a/*' + '*')
       exclude ('/lib/armeabi/*' + '*')
       exclude ('/lib/mips/*' + '*')
@@ -29,16 +27,6 @@ android {
       exclude ('/lib/x86_64/*' + '*')
   }
 }
-android {
-    packagingOptions {
-        pickFirst '**/AndroidManifest.xml'
-        // 或者更精确地排除冲突文件
-        // exclude '**/AndroidManifest.xml'
-    }
-}
-
-
-
 // Android Resolver Exclusions End
 android {
     ndkPath "**NDKPATH**"

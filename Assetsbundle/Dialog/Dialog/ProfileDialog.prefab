@@ -3631,8 +3631,8 @@ MonoBehaviour:
         - 
         - 
         - 
-        actionEnabled: 010101010101
-        actionIsOpen: 010101010101
+        actionEnabled: 000000010101
+        actionIsOpen: 000100010101
         actionStartIndex: 0000000005000000070000000a0000000c0000000f000000
         actionHashCodes: 3c3b42035ac85204603dd9055ac85204603dd905ba7ea101
         unityObjectParams: []
@@ -5733,7 +5733,7 @@ MonoBehaviour:
     locked: 0
     manualUpdate: 0
     keepDelayedEventsOnStateExit: 0
-    preprocessed: 0
+    preprocessed: 1
     ExposedEvents: []
     RestartOnEnable: 1
     EnableDebugFlow: 0
@@ -6477,6 +6477,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 825779167930288886}
     m_Modifications:
     - target: {fileID: 3156522116977482991, guid: bdda14e525a3c454fb84c02f3fc9042a, type: 3}
+      propertyPath: fsm.preprocessed
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3156522116977482991, guid: bdda14e525a3c454fb84c02f3fc9042a, type: 3}
       propertyPath: fsm.states.Array.data[2].actionData.actionEnabled.Array.data[0]
       value: 1
       objectReference: {fileID: 0}
@@ -6611,6 +6615,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 825779167930288886}
     m_Modifications:
+    - target: {fileID: 3156522116977482991, guid: bdda14e525a3c454fb84c02f3fc9042a, type: 3}
+      propertyPath: fsm.preprocessed
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3156522116977482991, guid: bdda14e525a3c454fb84c02f3fc9042a, type: 3}
       propertyPath: fsm.states.Array.data[2].actionData.actionEnabled.Array.data[0]
       value: 1
@@ -6747,6 +6755,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 825779167930288886}
     m_Modifications:
     - target: {fileID: 3156522116977482991, guid: bdda14e525a3c454fb84c02f3fc9042a, type: 3}
+      propertyPath: fsm.preprocessed
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3156522116977482991, guid: bdda14e525a3c454fb84c02f3fc9042a, type: 3}
       propertyPath: fsm.states.Array.data[2].actionData.actionEnabled.Array.data[0]
       value: 1
       objectReference: {fileID: 0}
@@ -6882,6 +6894,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 825779167930288886}
     m_Modifications:
     - target: {fileID: 3156522116977482991, guid: bdda14e525a3c454fb84c02f3fc9042a, type: 3}
+      propertyPath: fsm.preprocessed
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3156522116977482991, guid: bdda14e525a3c454fb84c02f3fc9042a, type: 3}
       propertyPath: fsm.states.Array.data[2].actionData.actionEnabled.Array.data[0]
       value: 1
       objectReference: {fileID: 0}
@@ -7012,6 +7028,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 825779167930288886}
     m_Modifications:
+    - target: {fileID: 3156522116977482991, guid: bdda14e525a3c454fb84c02f3fc9042a, type: 3}
+      propertyPath: fsm.preprocessed
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3156522116977482991, guid: bdda14e525a3c454fb84c02f3fc9042a, type: 3}
       propertyPath: fsm.states.Array.data[2].actionData.actionEnabled.Array.data[0]
       value: 1
@@ -7152,6 +7172,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 825779167930288886}
     m_Modifications:
     - target: {fileID: 3156522116977482991, guid: bdda14e525a3c454fb84c02f3fc9042a, type: 3}
+      propertyPath: fsm.preprocessed
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3156522116977482991, guid: bdda14e525a3c454fb84c02f3fc9042a, type: 3}
       propertyPath: fsm.states.Array.data[2].actionData.actionEnabled.Array.data[0]
       value: 1
       objectReference: {fileID: 0}
@@ -7286,6 +7310,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 825779167930288886}
     m_Modifications:
+    - target: {fileID: 3156522116977482991, guid: bdda14e525a3c454fb84c02f3fc9042a, type: 3}
+      propertyPath: fsm.preprocessed
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3156522116977482991, guid: bdda14e525a3c454fb84c02f3fc9042a, type: 3}
       propertyPath: fsm.states.Array.data[2].actionData.actionEnabled.Array.data[0]
       value: 1
@@ -8396,6 +8424,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 825779167930288886}
     m_Modifications:
     - target: {fileID: 3156522116977482991, guid: bdda14e525a3c454fb84c02f3fc9042a, type: 3}
+      propertyPath: fsm.preprocessed
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3156522116977482991, guid: bdda14e525a3c454fb84c02f3fc9042a, type: 3}
       propertyPath: fsm.states.Array.data[0].position.x
       value: 249.20312
       objectReference: {fileID: 0}
@@ -8984,6 +9016,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 891762323824207743, guid: 9c039ef87c4d33c46bf5067957945e27, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7331476992395037567, guid: 9c039ef87c4d33c46bf5067957945e27, type: 3}
+      propertyPath: fsm.preprocessed
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7331476992395037567, guid: 9c039ef87c4d33c46bf5067957945e27, type: 3}
